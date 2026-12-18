@@ -68,7 +68,13 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-size: 25px; font-weigh
 .introduction .quote-intro { margin-bottom: 10px; }
 blockquote { border-left: 2px solid var(--accent); padding: 3px 0 3px 22px; margin: 0 0 22px; }
 blockquote p { font-family: Georgia, "Times New Roman", serif; font-size: 21px; line-height: 1.62; color: var(--ink); }
-.research-interests { margin-top: 32px; padding-top: 25px; border-top: 1px solid var(--line); }
+.news-item { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; margin-top: 14px; font-size: 15px; line-height: 1.65; }
+.news-item time { color: var(--muted); font-size: 14px; line-height: 1.77; }
+.press-link { margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.news-item a, .press-link a { text-decoration: underline; text-decoration-color: #c6b080; }
+.news-item a:hover, .press-link a:hover { text-decoration-color: currentColor; }
+@media (max-width: 900px) { .news-item { grid-template-columns: 1fr; } }
+.news, .research-interests { margin-top: 32px; padding-top: 25px; border-top: 1px solid var(--line); }
 .interests-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 9px 28px; }
 .interests-list li { font-size: 15px; line-height: 1.55; position: relative; padding-left: 15px; }
 .interests-list li::before { content: ""; width: 4px; height: 4px; background: var(--accent); border-radius: 50%; position: absolute; left: 0; top: 10px; }
